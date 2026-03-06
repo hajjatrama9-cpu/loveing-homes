@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="حزم Loving Homes: Premium و Classic و Day مع مقارنة سهلة وخيارات إقامة طويلة مخصصة." />
+  <title>Loving Homes | الحزم</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الانتقال إلى الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">LH</span>
+        <span class="brand-text">
+          <span class="brand-name">Loving Homes</span>
+          <span class="brand-tagline">فندق ومنتجع  هونغ كونغ</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button"
+              aria-label="فتح قائمة التنقل"
+              aria-controls="primary-nav"
+              aria-expanded="false">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li><a class="nav-link" href="facilities.html">المرافق والخدمات</a></li>
+          <li><a class="nav-link is-active" href="packages.html" aria-current="page">الحزم</a></li>
+          <li><a class="nav-link nav-cta" href="contact.html">تواصل للحجز</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="مسار التصفح">
+          <a href="index.html">الرئيسية</a>
+          <span aria-hidden="true">›</span>
+          <span>الحزم</span>
+        </nav>
+
+        <h1 id="title">الحزم والأسعار</h1>
+        <p class="lead">
+          اختر الحزمة المناسبة بسهولة. يمكنك ضبط مدة الإقامة ومقارنة الميزات، ثم التواصل لتأكيد التوفر.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="controls-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="controls-title">حساب تقدير سريع</h2>
+          <p class="muted">التقدير لأغراض الإرشاد، والسعر النهائي يعتمد على التوفر واحتياج .</p>
+        </header>
+
+        <div class="pricing-controls" data-pricing>
+          <div class="field">
+            <label for="stayType">نوع الإقامة</label>
+            <select id="stayType" name="stayType">
+              <option value="boarding" selected>إقامة فندقية (ليالي)</option>
+              <option value="daycare">رعاية نهارية (يوم)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="duration">المدة</label>
+            <input id="duration" name="duration" type="number" inputmode="numeric"
+                   min="1" max="60" value="3" aria-describedby="durationHelp">
+            <p id="durationHelp" class="help">أدخل عدد الأيام/الليالي (1 إلى 60).</p>
+          </div>
+
+          <div class="field">
+            <label for="dogSize">حجم </label>
+            <select id="dogSize" name="dogSize">
+              <option value="small" selected>صغير</option>
+              <option value="medium">متوسط</option>
+              <option value="large">كبير</option>
+            </select>
+          </div>
+
+          <div class="estimate" aria-live="polite">
+            <p class="estimate-title">التقدير التقريبي</p>
+            <p class="estimate-value">
+              <span id="estimateAmount">—</span>
+              <span class="currency">HKD</span>
+            </p>
+            <p class="help">يمكنك بعد ذلك اختيار “قارن الحزم” لمقارنة الميزات.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="packages-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="packages-title">الحزم الأساسية</h2>
+          <p class="muted">ثلاث حزم واضحة + خيار مخصص للإقامات الطويلة.</p>
+        </header>
+
+        <div class="cards-grid packages-grid" data-packages>
+          <article class="card package" data-tier="premium">
+            <div class="package-head">
+              <h3>Premium</h3>
+              <p class="muted">تجربة راقية وتحديثات أكثر وخيارات نشاط موسّعة.</p>
+            </div>
+
+            <ul class="bullets">
+              <li>غرفة مميزة + راحة إضافية.</li>
+              <li>جلسة نشاط إضافية يوميًا.</li>
+              <li>تحديث يومي (صورة/ملاحظة) عند الطلب.</li>
+              <li>أولوية في جدولة التجميل.</li>
+            </ul>
+
+            <div class="package-meta">
+              <p class="price">
+                <span class="from">ابتداءً من</span>
+                <strong data-price="premium">—</strong>
+                <span class="currency">HKD/ليلة</span>
+              </p>
+            </div>
+
+            <div class="package-actions">
+              <button class="btn btn-secondary" type="button" data-compare="premium">أضف للمقارنة</button>
+              <a class="btn btn-primary" href="contact.html?plan=premium">اطلب حجز</a>
+            </div>
+          </article>
+
+          <article class="card package" data-tier="classic">
+            <div class="package-head">
+              <h3>Classic</h3>
+              <p class="muted">الخيار المتوازن لمعظم الحالات مع خدمات أساسية كاملة.</p>
+            </div>
+
+            <ul class="bullets">
+              <li>غرفة مكيّفة/مدفّأة.</li>
+              <li>جلسات لعب يومية بإشراف.</li>
+              <li>تنظيف دوري ومعايير سلامة.</li>
+              <li>تحديثات عند الطلب.</li>
+            </ul>
+
+            <div class="package-meta">
+              <p class="price">
+                <span class="from">ابتداءً من</span>
+                <strong data-price="classic">—</strong>
+                <span class="currency">HKD/ليلة</span>
+              </p>
+            </div>
+
+            <div class="package-actions">
+              <button class="btn btn-secondary" type="button" data-compare="classic">أضف للمقارنة</button>
+              <a class="btn btn-primary" href="contact.html?plan=classic">اطلب حجز</a>
+            </div>
+          </article>
+
+          <article class="card package" data-tier="day">
+            <div class="package-head">
+              <h3>Day Care</h3>
+              <p class="muted">رعاية نهارية مع أنشطة ومتابعة خلال اليوم.</p>
+            </div>
+
+            <ul class="bullets">
+              <li>جلسات لعب وتنشيط.</li>
+              <li>راحة داخلية في بيئة مكيفة.</li>
+              <li>متابعة أكل/ماء حسب التعليمات.</li>
+              <li>تسليم واستلام داخل ساعات العمل.</li>
+            </ul>
+
+            <div class="package-meta">
+              <p class="price">
+                <span class="from">ابتداءً من</span>
+                <strong data-price="day">—</strong>
+                <span class="currency">HKD/يوم</span>
+              </p>
+            </div>
+
+            <div class="package-actions">
+              <button class="btn btn-secondary" type="button" data-compare="day">أضف للمقارنة</button>
+              <a class="btn btn-primary" href="contact.html?plan=day">اطلب رعاية نهارية</a>
+            </div>
+          </article>
+
+          <article class="card package package-custom" data-tier="custom">
+            <div class="package-head">
+              <h3>حزم مخصصة للإقامة الطويلة</h3>
+              <p class="muted">مناسبة لمن يحتاج أسبوعين فأكثر مع احتياجات خاصة.</p>
+            </div>
+
+            <ul class="bullets">
+              <li>تخطيط غذائي ونشاط حسب الحالة.</li>
+              <li>خصومات مرنة حسب المدة.</li>
+              <li>جدولة توصيل/استلام.</li>
+              <li>متابعة منظمة وتقارير مختصرة.</li>
+            </ul>
+
+            <div class="package-actions">
+              <a class="btn btn-primary" href="contact.html?plan=custom">اطلب عرضًا مخصصًا</a>
+              <a class="btn btn-ghost" href="facilities.html">راجع الخدمات</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Comparison (Distinction-ready) -->
+        <section class="compare" aria-labelledby="compare-title" data-compare>
+          <div class="compare-head">
+            <h2 id="compare-title">مقارنة الحزم</h2>
+            <p class="muted">اختر حتى حزمتين للمقارنة (لتبقى القراءة واضحة على الهاتف).</p>
+          </div>
+
+          <div class="compare-status" aria-live="polite">
+            <p>المحدد للمقارنة: <strong id="compareSelected">لا شيء</strong></p>
+            <button class="btn btn-ghost" type="button" data-compare-clear>مسح الاختيار</button>
+          </div>
+
+          <div class="table-wrap" role="region" aria-label="جدول مقارنة الحزم" tabindex="0">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">الميزة</th>
+                  <th scope="col" id="colA">—</th>
+                  <th scope="col" id="colB">—</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">غرفة مكيّفة/مدفّأة</th>
+                  <td data-feature="room" data-col="a">—</td>
+                  <td data-feature="room" data-col="b">—</td>
+                </tr>
+                <tr>
+                  <th scope="row">جلسات لعب يومية</th>
+                  <td data-feature="play" data-col="a">—</td>
+                  <td data-feature="play" data-col="b">—</td>
+                </tr>
+                <tr>
+                  <th scope="row">تحديثات يومية</th>
+                  <td data-feature="updates" data-col="a">—</td>
+                  <td data-feature="updates" data-col="b">—</td>
+                </tr>
+                <tr>
+                  <th scope="row">أولوية تجميل</th>
+                  <td data-feature="grooming" data-col="a">—</td>
+                  <td data-feature="grooming" data-col="b">—</td>
+                </tr>
+                <tr>
+                  <th scope="row">مناسب للرعاية النهارية</th>
+                  <td data-feature="daycare" data-col="a">—</td>
+                  <td data-feature="daycare" data-col="b">—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-foot">
+            <a class="btn btn-primary" href="contact.html">تواصل لتأكيد التوفر</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="help-title">
+      <div class="container">
+        <h2 id="help-title">نصائح لاختيار الحزمة</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>للجراء أو  الحساسة</h3>
+            <p>اختر Premium أو اطلب خطة مخصصة لضمان متابعة إضافية وروتين أكثر استقرارًا.</p>
+          </article>
+          <article class="card">
+            <h3>للسفر القصير</h3>
+            <p>Classic مناسب لإقامة آمنة مع أنشطة يومية وتواصل عند الطلب.</p>
+          </article>
+          <article class="card">
+            <h3>للدوام اليومي</h3>
+            <p>Day Care يمنح نشاطًا وتفاعلًا خلال اليوم ثم يعود  للمنزل مساءً.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">Loving Homes</h3>
+        <p class="muted">حزم واضحة مع خيار مخصص للإقامات الطويلة.</p>
+      </div>
+      <div>
+        <h4 class="footer-subtitle">روابط</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="facilities.html">المرافق والخدمات</a></li>
+          <li><a href="contact.html">التواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-subtitle">معلومات</h4>
+        <ul class="footer-meta">
+          <li><span class="k">الساعات:</span> يوميًا 08:00–20:00</li>
+          <li><span class="k">البريد:</span> hello@lovinghomes.hk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> Loving Homes.</small>
+    </div>
+  </footer>
+</body>
+</html>
